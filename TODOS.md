@@ -346,3 +346,29 @@ What I want
 What I need
 Card bonuses
 genel tüm hayat kararlarını ver
+
+—————
+
+## Proje & Ekosistem İyileştirmeleri, Girişimler ve Dijital Varlıklar
+
+- **Test, Firebase ve CI/CD İyileştirmeleri:**
+  - Tüm projelerde otomatik test kapsamını, Firebase entegrasyonlarını ve CI/CD pipeline'larını en üst seviyeye çıkar.
+  - Kurumsal/büyük teknoloji şirketlerinin uyguladığı en iyi pratikleri, mimari kalıpları ve otomasyon standartlarını istisnasız bu projelere uyarla.
+  - Sistemleri statik yapıdan çıkarıp tamamen dinamik, veri odaklı ve otonom hale getir.
+
+- **Sosyal Medya, Marka ve Dijital Görünürlük:**
+  - Tüm platformlarda (LinkedIn, X/Twitter, Instagram, YouTube vb.) resmi sosyal medya hesaplarını kur, bio/açıklamalarını ve editoryal içerik akışını profesyonelce hazırla.
+  - İş alma ve lead toplama kanallarını aktif et (Armut ve benzeri hizmet platformlarında profil optimizasyonu, müşteri akışı).
+  - SEO ve içerik stratejisiyle organik görünürlüğü maksimize et.
+
+- **Girişimcilik, Fon ve SaaS Portföyü:**
+  - Geliştirilen ürünleri ölçeklenebilir SaaS modellerine dönüştür.
+  - Girişimler için fon, hibe, yatırım ve hızlandırıcı programlarını düzenli olarak araştır, kovala ve başvuruları yönet.
+
+- **Aile ve İş Odaklı Projeler:**
+  - Ben (kişisel portföy, SaaS, otonom gelir botları)
+  - Babam
+  - Teyzem
+  - Dayım
+  - İş/kurumsal projeler için sosyal medyalar, lead/hizmet kanalları (Armut vb.), SEO ve SaaS dönüşümleri
+
