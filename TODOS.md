@@ -351,4 +351,9 @@ genel tüm hayat kararlarını ver
 
 tüm projelerde test firebase cicd leri iyileştir şirketlerin yaptığı her şeyi bu projelere uygula Tüm sosyal medyalarını kur girişimlerine fon kovala hepsini dinamikleştir de  projeler ben babam teyzem dayım teyzem iş için sosyal medyalar armut vb siteler seo saas
 
+—————
+
+Haritalarda gezilecek yerler yapılacak şeyler listeleri. İnsanları nerede gezdirebilirim rotaları. Ankara istanbul konya genel araştır yemek, neler yapılır
+
+
 
