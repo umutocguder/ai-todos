@@ -355,5 +355,39 @@ tüm projelerde test firebase cicd leri iyileştir şirketlerin yaptığı her �
 
 Haritalarda gezilecek yerler yapılacak şeyler listeleri. İnsanları nerede gezdirebilirim rotaları. Ankara istanbul konya genel araştır yemek, neler yapılır
 
+—————
+
+Youtube Kids projesi yap
+Ai - kişisel kanal sosyal medyaları aç
+11hopem Kendimize bir ödeme sistemi ve web sitesinin içinde
+11hopem müşterilerime özel task oluşturma sistemi trello gibi hataları otomatik yakalayıp çözücez. Tabi bununla beraber artık trelloları genel silme işlemi yapıcaz.
+Sence daha iyi yapabilir miydin detaylıca bak bakalım kendini eleştir ve daha iyi hale getir yapını lütfen. mesela numaralandırmanı sevmedim. Çok daha fazla folderlama beklerdim mesela. biraz daha çabala bu dosyaları düzenlemek için
+kendimi uzun uzun anlattığım bir ses kaydı olabilir.
+google drive tarafındaki her türlü google photosa atılabilecek şeyi google photosa atabilir miyiz. google photosa başarıyla yüklendikten sonra driveden kaldırabiliriz. ancak emin ol photosa ekleyebildiğinden
+sistemler BE fln ayakta mı sürekli kontrol eden bir agent
+hermesi telefona kur ve son kurulan şeylerden telefona inecekler varsa onları indir
+BE işini nasıl ücretesiz ve iyi şekilde hallederiz? Genele açacağımız projelerde farklı çözümelere gidilebilir. bir çok farklı projemiz var biliyosun
+Her zaman bir başka model girebilir her türlü bilgiyi mdne yazarak ilerle
+instadaki tüm mesajlarımızı export edip ardından sil.
+Wpdeki tüm mesajlarımızı export edip ardından sil.
+iphone miroring uygulamasını açıp turkcell uygulamasını açıp salla kazan yapmasını istyiorum bu botun bana. Seçimi de kendisi yapsın. Öncelik sıramız -> normal internet > instagram > youtube şeklinde farklı alanlar gelirse botumuza ekleriz.
+diğer hattı iş hattı gibi kullan (whatsap business bağla hatta e sim yap o hattı 11hopeme entegre et)
+büyük modele işi verip alt küçük modellirin işleri yaptığı yapıyı istiyorum nasıl kurarım? Mesela şunu da istyiorum yazılım işi verince yönetici, testçi, tasarımcı, analist, codereviewer, developer gibi ajanlar yapıp çıktıları kontrol ettirmek iş akışını yapmak
+ikinci beyin olayını tam olarak kurmak istiyorum.
+takvimlerimimin hangileri dolu şu anda umutocgdr@gmail.com daki
+simayın siteyi revize et
+yatırım kovalamak için bir alan aç bize tubitak devlet farklı yatırımcılardan yaıtırım kovalıycaz
+etrafımda yazılım satabileceklerime bak
+babamın işinin dönüşümünü yapalım
+her şeyi googleye tekrar geçir wp sil komple her iclodu iptal et
+obsidian kurdum açtım tüm projeleri buraya implement et
+tüm avenox videolarını izle
+obsidyen kurulumu yapman lazım
+sgb kariyer kapısı işkur başvuru tusaş aselsan işkur Roketsan havelsan artitech bankalar tai her bankaya hergün giren ai her siteye her gün giren ai her linkedine her gün giren ai her şirkete direkt cv atan ai tüm web sitelerini gezen ai tüm freelance sitelerine otomatik beni yükleyen ai
+instada kaydettiklerime bak.
+BE için bir karar ver
+pipelinelerimiz hep patlıyor devopsu öğren derinlemesine
+
+
 
 
