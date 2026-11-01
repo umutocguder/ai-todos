@@ -388,6 +388,12 @@ instada kaydettiklerime bak.
 BE için bir karar ver
 pipelinelerimiz hep patlıyor devopsu öğren derinlemesine
 
+—————
+
+insta watch later
+youtube watch later
+
+
 
 
 
