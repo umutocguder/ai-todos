@@ -375,7 +375,6 @@ diğer hattı iş hattı gibi kullan (whatsap business bağla hatta e sim yap o 
 büyük modele işi verip alt küçük modellirin işleri yaptığı yapıyı istiyorum nasıl kurarım? Mesela şunu da istyiorum yazılım işi verince yönetici, testçi, tasarımcı, analist, codereviewer, developer gibi ajanlar yapıp çıktıları kontrol ettirmek iş akışını yapmak
 ikinci beyin olayını tam olarak kurmak istiyorum.
 takvimlerimimin hangileri dolu şu anda umutocgdr@gmail.com daki
-simayın siteyi revize et
 yatırım kovalamak için bir alan aç bize tubitak devlet farklı yatırımcılardan yaıtırım kovalıycaz
 etrafımda yazılım satabileceklerime bak
 babamın işinin dönüşümünü yapalım
