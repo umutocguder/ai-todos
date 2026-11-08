@@ -393,6 +393,13 @@ pipelinelerimiz hep patlıyor devopsu öğren derinlemesine
 insta watch later
 youtube watch later
 
+—————
+
+vercelden arınma 
+seo yapılması
+beni tanıtacak soruları sor onları bilerek mdmize yaz tamamen kendimi
+
+
 
 
 
